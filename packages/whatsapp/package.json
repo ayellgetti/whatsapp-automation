@@ -1,0 +1,1 @@
+{"name":"@crm/whatsapp","version":"1.0.0","type":"module","scripts":{"dev":"tsx watch src/index.ts"},"dependencies":{"@hapi/boom":"^10.0.1","@whiskeysockets/baileys":"^7.0.0","pino":"^9.6.0","qrcode":"^1.5.4","sharp":"^0.35.6"}}

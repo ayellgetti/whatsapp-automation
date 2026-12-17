@@ -1,0 +1,1 @@
+{"name":"@crm/automation","version":"1.0.0","type":"module","dependencies":{"bullmq":"^5.34.10","ioredis":"^5.4.2"}}
